@@ -1,14 +1,14 @@
 ### Index
-* [contains](https://github.com/cheton/flattree/wiki/Functions:-Node/#contains)
-* [getChildAt](https://github.com/cheton/flattree/wiki/Functions:-Node/#getchildatindex)
-* [getChildren](https://github.com/cheton/flattree/wiki/Functions:-Node#getchildren)
-* [getFirstChild](https://github.com/cheton/flattree/wiki/Functions:-Node#getfirstchild)
-* [getLastChild](https://github.com/cheton/flattree/wiki/Functions:-Node#getlastchild)
-* [getNextSibling](https://github.com/cheton/flattree/wiki/Functions:-Node#getnextsibling)
-* [getParent](https://github.com/cheton/flattree/wiki/Functions:-Node#getparent)
-* [getPreviousSibling](https://github.com/cheton/flattree/wiki/Functions:-Node#getprevioussibling)
-* [hasChildren](https://github.com/cheton/flattree/wiki/Functions:-Node#haschildren#)
-* [isLastChild](https://github.com/cheton/flattree/wiki/Functions:-Node#islastchild)
+* [contains](https://github.com/cheton/flattree/wiki/API#containsnode)
+* [getChildAt](https://github.com/cheton/flattree/wiki/API#getchildatindex)
+* [getChildren](https://github.com/cheton/flattree/wiki/API#getchildren)
+* [getFirstChild](https://github.com/cheton/flattree/wiki/API#getfirstchild)
+* [getLastChild](https://github.com/cheton/flattree/wiki/API#getlastchild)
+* [getNextSibling](https://github.com/cheton/flattree/wiki/API#getnextsibling)
+* [getParent](https://github.com/cheton/flattree/wiki/API#getparent)
+* [getPreviousSibling](https://github.com/cheton/flattree/wiki/API#getprevioussibling)
+* [hasChildren](https://github.com/cheton/flattree/wiki/API#haschildren#)
+* [isLastChild](https://github.com/cheton/flattree/wiki/API#islastchild)
 
 ***
 
